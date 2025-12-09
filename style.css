@@ -1,0 +1,279 @@
+/******************************************************************************
+START Glitch hello-app default styles
+
+The styles in this section do some minimal CSS resets, set default fonts and 
+colors, and handle the layout for our footer and "Remix on Glitch" button. If
+you're new to CSS they may seem a little complicated, but you can scroll down
+to this section's matching END comment to see page-specific styles.
+******************************************************************************/
+
+/* 
+  The style rules specify elements by type and by attributes such as class and ID
+  Each section indicates an element or elements, then lists the style properties to apply
+  See if you can cross-reference the rules in this file with the elements in index.html
+*/
+
+/* Our default values set as CSS variables */
+:root {
+  --color-bg: #ffffff;
+  --color-text-main: #000000;
+  --color-primary: #c9f6a2;
+  --wrapper-height: 87vh;
+  --image-max-width: 300px;
+  --image-margin: 3rem;
+  --font-family: "PT Mono";
+  --font-family-header: "PT Mono";
+  
+}
+
+/* Basic page style resets */
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+
+/* Import fonts */
+@font-face {
+  font-family: PT Mono;
+  src: url("https://cdn.glitch.global/bbc07311-0db0-4de6-ba89-3a9c57a07a53/PTMono-Regular.otf?v=1641939933662")
+    format("opentype");
+}
+
+
+/******************************************************************************
+END Glitch hello-app default styles
+******************************************************************************/
+
+body {
+  /*border-style: solid;
+  border-width: 15px;
+  border-color: #e8eded;*/
+  font-family: PT Mono;
+  background-color: var(--color-bg);
+}
+
+
+/* Page structure */
+.wrapper {
+  min-height: var(--wrapper-height);
+  display: grid;
+  place-items: center;
+  margin: 0 1rem;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+/* Very light scaling for our illustration */
+.title {
+  display: flex;
+  flex-direction: column;
+  color: #0b0a0a;
+  font-family: PT Mono;
+  font-style: normal;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 105%;
+  margin: 0;
+}
+.ellips {
+  align-items: center;
+  max-height: 50px;
+}
+/* Very light scaling for our illustration */
+.clogo {
+  align-items: center;
+  max-width: 150px;
+  max-height: var(--image-max-width);
+  margin-top: var(--image-margin);
+}
+.leafs {
+  align-items: center;
+  /*max-width: 500px; */
+  max-height: 700px;
+  /*margin-top: var(--image-margin);*/
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin-top: 15;
+  padding: -7px;
+}
+
+nav ul li {
+  display: inline-block;
+  text-align: center;
+  font-family: PT Mono;
+  font-size: 40;
+}
+
+nav ul li a:hover {
+  color: #c9f6a2 !important;
+}
+
+nav ul li a {
+  display: inline-block;
+  padding: 20px 35px;
+  transition: all 0.2s;
+
+  /* font-size: 18;*/
+  color: black;
+}
+/* Navigation grid */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem auto 0;
+  padding: 1rem 0 0.75rem 0;
+  width: 100%;
+  flex-wrap: wrap;
+  border-top: 4px solid #fff;
+}
+
+.footer a:not(.btn--remix):link,
+a:not(.btn--remix):visited {
+  font-family: PT Mono;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 1.1rem;
+  color: #000;
+  text-decoration: none;
+  border-style: none;
+}
+.footer a:hover {
+  background: var(--color-primary);
+}
+
+.footer .links {
+  padding: 0.5rem 1rem 1.5rem;
+  white-space: nowrap;
+}
+
+.divider {
+  padding: 0 1rem;
+}
+/* Instructions */
+.instructions {
+  margin: 1rem auto 0;
+}
+
+/* Button - Add it from the README instructions 
+button,
+input {
+  font-family: inherit;
+  font-size: 100%;
+  background: #ffffff;
+  border: 1px solid #000000;
+  box-sizing: border-box;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  transition: 500ms;
+} */
+
+/* Subheading */
+h2 {
+  color: #0b0a0a;
+}
+
+/* Interactive image */
+.clogo:active {
+  transform: translateY(5px);
+  
+}
+
+/* Button dip
+- Toggling this class on and off will move it down and up again
+- The button transition property above determines the speed of the translate (500ms)
+*/
+.dipped {
+  transform: translateY(5px);
+}
+
+/*about page content*/
+
+.hey {
+  text-align: center;
+  /*margin-top: 200;*/
+  font-family: PT Mono;
+  font-size: 50;
+}
+.me {
+  align-items: right;
+  max-width: 150px;
+}
+.wordz {
+  margin: auto;
+  width: 95%;
+  border: 2px solid black;
+
+  display: inline-block;
+
+  padding: 30px;
+}
+.wordz p {
+  font-family: PT Mono;
+  font-size: 14;
+  color: black;
+
+  text-align: left;
+  float: left;
+
+  width: 500px;
+}
+
+/*art page list contents
+
+.imglist {
+  align-items: center;
+  display: inline-block;
+  max-width: 10px;
+  padding: 10px; 
+  max-height: var(--image-max-width);
+  
+  
+}*/
+.phil {
+  align-items: center;
+  max-width: 500px;
+  padding: 10px;
+  
+}
+.mid {
+  align-items: center;
+  max-width: 400px;
+  padding: 10px;
+}
+.hug {
+  align-items: center;
+  max-width: 1000px;
+  padding: 10px;
+}
+.phresh {
+  align-items: center;
+  max-width: 700px;
+  padding: 30px;
+  
+}
+.civvy {
+  align-items: center;
+  max-width: 1000px;
+  padding: 0px; 
+  
+}
+.ant {
+  align-items: center;
+  max-width: 300px;
+  padding: 20px;
+}
+.xhug {
+  margin-left: 10em;
+  align-items: center;
+  min-width: 500px;
+  max-width: 1000px;
+  padding: 10px;
+}
